@@ -34,5 +34,5 @@ A micro:bit appears next to you in the world, and **Hello!** scrolls across its 
 Click **Done** to keep coding. All the micro:bit blocks are in the ``||microbit:micro:bit||`` category.
 
 ```package
-microbit-for-minecraft=github:xRIVERLIKEx/microbit-for-minecraft
+microbit-for-minecraft=github:xRIVERLIKEx/microbit-for-minecraft#v0.11.3
 ```
