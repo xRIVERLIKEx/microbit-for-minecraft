@@ -10,7 +10,8 @@
         "main.blocks",
         "main.ts",
         "README.md",
-        "start.md"
+        "start.md",
+        "start-pintest.md"
     ],
     "testFiles": [
         "test.ts"
